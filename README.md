@@ -1,4 +1,3 @@
-# Metroid-2-Gameboy-Recompilation
 # Metroid II: Return of Samus — PC Port
 
 Explore SR388 in a fan-made Windows port of the Game Boy classic. The port recompiles the supported color-patched ROM into a native PC executable and brings the game to a 4:3 playfield with a separate sidebar. The sidebar puts the minimap, health, energy tanks, missiles, and remaining Metroid count beside the action. The current release uses the original black backgrounds and original tile and sprite artwork.
